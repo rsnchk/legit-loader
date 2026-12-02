@@ -1,6 +1,6 @@
 package io.github.rsnchk.legit;
 
-public class Main {
+public final class Main {
     public static void main(String[] args) {
         IO.println("Hello world!!");
     }
